@@ -1,0 +1,115 @@
+body {
+    background:#e1e1e1;
+    font-family:sans-serif;
+    margin:20px;
+}
+
+h1 {
+    color:#000;
+    text-align: center;
+}
+
+.profile-panel {
+    margin-bottom: 20px;
+}
+
+.profile-panel button {
+    background-color: #2196F3;
+    color: #ddd;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: 0.2s;
+}
+
+.profile-panel button:hover {
+    background-color: #1974bf;
+}
+
+table {
+    border-collapse:collapse;
+    width:100%;
+    margin-bottom:10px;
+    color:#000;
+}
+
+.table-header {
+    display: flex;
+    align-items: center;       /* vertical center */
+    justify-content: space-between; /* h2 di kiri, tombol di kanan */
+    margin-bottom: 10px;       /* jarak ke tabel */
+}
+
+.table-header h2 {
+    margin: 0;
+    font-size: 1.4em;
+}
+
+.table-header button.add {
+    background-color: #28a745; /* hijau */
+    color: #000;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: 0.2s;
+}
+
+.table-header button.add:hover {
+    background-color: #218838;
+}
+
+th, td {
+    border:1px solid #191818;
+    padding:6px;
+    text-align: center;
+}
+
+th {
+    background:#335dd1;
+    text-align: center;
+    color: #ddd;
+}
+
+input, select {
+    width:95%;
+    padding:4px;
+    margin-bottom:5px;
+    background:#ddd;
+    color:#000;
+    border:1px solid #555;
+}
+
+button {
+    padding:5px 8px;
+    margin-right:4px;
+    cursor:pointer;
+}
+
+button.add {
+    background:#4CAF50;
+    color:white !important;
+    border:none;
+    border-radius: 6px;
+}
+
+button.edit {
+    background:#f5e20d;
+    color:#000;
+    border:none;
+    border-radius: 6px;
+}
+
+button.delete {
+    background:#f44336;
+    color:white;
+    border:none;
+    border-radius: 6px;
+}
+
+.tab{
+    margin-bottom:20px;
+}
